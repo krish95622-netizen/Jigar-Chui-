@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jigar ♡ Chui | 10 Months</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(145deg,#fff5f8,#ffe0eb,#ffd0e1);font-family:Georgia,serif;color:#71344f}
+main{max-width:700px;margin:auto;padding:22px 15px}
+.hero,.card{background:#ffffffdf;border-radius:26px;padding:28px 20px;margin:18px 0;text-align:center;box-shadow:0 10px 30px #bd477722}
+h1{font-size:48px;color:#c93670}
+h1 span{display:block;font-size:25px;color:#e66f9b}
+h2{color:#c93670}
+p{font:15px/1.8 Arial,sans-serif}
+button{border:0;border-radius:30px;padding:14px 24px;background:linear-gradient(135deg,#ff8db4,#e94e88);color:white;font-weight:bold;font-size:15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.reason{background:#fff0f5;padding:15px;border-radius:16px;text-align:center;font:14px Arial;color:#87536b}
+.reason b{display:block;color:#d34d83;margin-bottom:7px}
+.letter{display:none;background:#fff7fa;padding:18px;border-radius:18px;margin-top:15px;text-align:left}
+.letter.show{display:block}
+#lock{position:fixed;inset:0;background:linear-gradient(145deg,#fff5f8,#ffd0e1);display:flex;align-items:center;justify-content:center;padding:20px;z-index:5}
+.lockbox{background:white;padding:30px 22px;border-radius:25px;text-align:center;width:100%;max-width:370px}
+input{width:100%;padding:14px;border:1px solid pink;border-radius:12px;font-size:18px;text-align:center;margin:12px 0}
+#content{display:none}
+footer{text-align:center;padding:25px;color:#b65a80}
+</style>
+</head>
+<body>
+<div id="lock">
+<div class="lockbox">
+<div style="font-size:55px">🔐💗</div>
+<h2>A little secret</h2>
+<p>Only someone special knows the password...</p>
+<input id="pass" type="password" placeholder="Enter password">
+<button onclick="unlock()">Unlock our love ♡</button>
+<p id="error" style="display:none;color:#c93670">Try again 💗</p>
+</div>
+</div>
+
+<main id="content">
+<section class="hero">
+<div>💗 A LITTLE SURPRISE MADE WITH LOVE 💗</div>
+<h1>10 Months<span>of Jigar & Chui</span></h1>
+<p>Different places, one special connection. This little page is just for you, Chui.</p>
+<button onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">Open our little world ♡</button>
+</section>
+
+<section class="card" id="story">
+<h2>OUR LITTLE LOVE STORY 💕</h2>
+<h2>Jigar ♡ Chui</h2>
+<p>Ten months of conversations, smiles, memories and choosing each other—even from far away. The distance is real, but so is the care we share.</p>
+🌷 💌 🌷
+</section>
+
+<section class="card">
+<h2>10 Little Reasons 💕</h2>
+<p>A tiny reminder of how much you mean to me.</p>
+<div class="grid">
+<div class="reason"><b>01 ♡</b>Your smile</div>
+<div class="reason"><b>02 ♡</b>Your cute ways</div>
+<div class="reason"><b>03 ♡</b>Our conversations</div>
+<div class="reason"><b>04 ♡</b>Your kindness</div>
+<div class="reason"><b>05 ♡</b>The way you care</div>
+<div class="reason"><b>06 ♡</b>Our silly moments</div>
+<div class="reason"><b>07 ♡</b>Your honesty</div>
+<div class="reason"><b>08 ♡</b>Feeling understood</div>
+<div class="reason"><b>09 ♡</b>Every memory</div>
+<div class="reason"><b>10 ♡</b>Simply being you</div>
+</div>
+</section>
+
+<section class="card">
+<h2>A Letter For You, Chui 💌</h2>
+<p>There's a little message waiting inside.</p>
+<div style="font-size:55px">💌</div>
+<button onclick="document.getElementById('letter').classList.toggle('show')">Open my letter</button>
+<div class="letter" id="letter">
+<p>My dearest Chui,</p>
+<p>Happy 10 months to us! 💗 Even though we're far apart, you make ordinary days feel special. Thank you for every conversation, every laugh and every little moment we've shared.</p>
+<p>I may not be beside you today, but I hope this small surprise makes you feel loved and appreciated. Here's to more memories, more smiles and the day distance feels a little smaller.</p>
+<p style="text-align:right;color:#c93670"><b>Always with love,<br>Jigar ♡</b></p>
+</div>
+</section>
+
+<section class="card">
+<div style="font-size:45px">🧸💗</div>
+<h2>One Last Thing...</h2>
+<p>Chui, you are my favourite notification and a very special part of my days. Happy 10 months, sweetheart!</p>
+<h2>Jigar ♡ Chui</h2>
+</section>
+<footer>Made with lots of love · 10 months and counting ♡</footer>
+</main>
+
+<script>
+function unlock(){
+if(document.getElementById('pass').value==='191322'){
+document.getElementById('lock').style.display='none';
+document.getElementById('content').style.display='block';
+}else{
+document.getElementById('error').style.display='block';
+}
+}
+document.getElementById('pass').addEventListener('keydown',e=>{
+if(e.key==='Enter')unlock();
+});
+</script>
+</body>
+</html>
